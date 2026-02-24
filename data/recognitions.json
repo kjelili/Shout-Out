@@ -1,0 +1,47 @@
+[
+  {
+    "id": 3,
+    "sender": "Jelili",
+    "recipient": "Abdullahi",
+    "message": "This is to appreciate Abdullahi for managing the team effectively on the ScamShot app. Well done, sir.",
+    "valueTags": [
+      "Collaboration",
+      "Service",
+      "Leadership"
+    ],
+    "visibility": "public",
+    "status": "approved",
+    "timestamp": "2026-01-04T22:42:27.942733",
+    "reactions": []
+  },
+  {
+    "id": 2,
+    "sender": "Jelili ",
+    "recipient": "AbdulAlim",
+    "message": "AbdulAlim remains a valuable asset on the knowledge bridge project. Thanks for all you do, boss.",
+    "valueTags": [
+      "Creativity",
+      "Leadership",
+      "Kindness"
+    ],
+    "visibility": "public",
+    "status": "approved",
+    "timestamp": "2026-01-04T22:39:07.311527",
+    "reactions": []
+  },
+  {
+    "id": 1,
+    "sender": "Jelili",
+    "recipient": "Abdulsalam",
+    "message": "This is to appreciate Alim for his effort on the Shout Out project. Kudos, you remain a valuable asset in the team",
+    "valueTags": [
+      "Reliability",
+      "Collaboration",
+      "Innovation"
+    ],
+    "visibility": "public",
+    "status": "approved",
+    "timestamp": "2026-01-04T22:35:03.389855",
+    "reactions": []
+  }
+]
